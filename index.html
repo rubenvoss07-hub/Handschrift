@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Handwriting Studio</title>
+<title>Handschriftgenerator</title>
 <style>
 @font-face {
   font-family: 'HW';
@@ -115,7 +115,7 @@ input[type=range]{width:100%;accent-color:var(--accent);}
 </head>
 <body>
 <div class="topbar">
-  <div class="brand"><span class="pen">&#9999;&#65039;</span> Handwriting Studio</div>
+  <div class="brand"><span class="pen">&#9999;&#65039;</span> Handschriftgenerator</div>
   <div class="actions">
     <button id="reroll" class="ghost">&#8635; Re&#8209;roll</button>
     <button id="png">PNG</button>
@@ -239,7 +239,7 @@ const state = {
   fonts: [],            // custom fonts: {id,name,type:'ttf'|'drawn',...}
   selected: 'builtin',
   settings: { ink:'#e67300', fontSize:26, sizeVar:4, rotVar:2.5, charSpacing:0.75, wordSpace:8, showLines:true },
-  text: "Hallo! Dieser Text wird in meiner eigenen Handschrift gerendert.\n\nMathe: √9 = 3, x ≤ 10°, ¼ + ¼ = ½\n\n# Gedruckte Überschrift\nGemischt: getippt und handschriftlich.",
+  text: "Hallo! Dieser Text wird in meiner Handschrift gerendert.\n\n# Überschrift\nGetippt und handschriftlich.",
 };
 function lsGet(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
 function lsSet(k,v){ try { localStorage.setItem(k,v); return true; } catch(e){ alert('Could not save (storage full or blocked).'); return false; } }
