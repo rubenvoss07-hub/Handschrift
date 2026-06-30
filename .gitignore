@@ -1,0 +1,5 @@
+# inkhandwriting skill output
+inkhandwriting-output/
+
+# local node deps (not required by the skill, but just in case)
+node_modules/
